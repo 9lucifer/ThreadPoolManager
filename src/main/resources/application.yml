@@ -1,0 +1,12 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: thread-pool-manager
+
+# 日志配置
+logging:
+  level:
+    root: INFO
+    com.itsoku.lesson009: DEBUG
